@@ -1,0 +1,37 @@
+{
+  "name": "tatulai-skills",
+  "owner": {
+    "name": "Tatul",
+    "url": "https://github.com/TatulAi"
+  },
+  "metadata": {
+    "description": "Practical Claude skills for n8n automation, AI agents, vibe coding and selling automation services. Each skill is distilled from a public talk or lecture, with the source credited inside.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "automation-agent-skills",
+      "description": "Build, test and review AI agents and n8n workflows: approval gates, evaluation loops, tool-calling review, multi-agent decisions, spec-first vibe coding.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/n8n-agent-human-approval-gates",
+        "./skills/n8n-agent-evaluation-loop",
+        "./skills/agent-tool-calling-review",
+        "./skills/multi-agent-architecture-decision",
+        "./skills/spec-first-vibe-build"
+      ]
+    },
+    {
+      "name": "automation-freelance-skills",
+      "description": "Win and run automation clients: first-client outreach, bottleneck discovery calls, value-based pricing.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/first-clients-outbound-funnel",
+        "./skills/automation-client-bottleneck-discovery",
+        "./skills/value-based-b2b-pricing"
+      ]
+    }
+  ]
+}
