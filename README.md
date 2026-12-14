@@ -5,7 +5,7 @@ Practical [Agent Skills](https://docs.claude.com/en/docs/agents-and-tools/agent-
 Every skill here started as a talk or lecture worth learning from (Stanford, Y Combinator, n8n, practitioners). I distilled each one into a step-by-step procedure that Claude can follow while you work. The original source is credited and linked at the bottom of every SKILL.md.
 
 Curated and maintained by **Tatul**, an automation and AI-dev freelancer.
-GitHub [@TatulAi](https://github.com/TatulAi) · Instagram [@_tatul_gh](https://instagram.com/_tatul_gh)
+LinkedIn [ai-tatul](https://www.linkedin.com/in/ai-tatul/) · GitHub [@TatulAi](https://github.com/TatulAi) · Instagram [@_tatul_gh](https://instagram.com/_tatul_gh)
 
 ---
 
